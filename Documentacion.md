@@ -83,7 +83,7 @@ classDiagram
     OrderPaymentService --> PaymentProcessorFactory
     PaymentProcessorFactory --> DummyPaymentProcessor
     Payment --> Order
-
+```
 Justificación del Diseño
 1) CBV en la Capa de Interfaz
 Por qué: Mantiene las vistas simplificadas y enfocadas únicamente en solicitud/respuesta.
