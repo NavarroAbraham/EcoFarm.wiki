@@ -178,7 +178,7 @@ POST http://api-gateway:8000/api/orders
 
 ### 3.4 Mejoras de Escalabilidad Implementadas
 
-#### **1. Serializers Agnósticos**
+#### **1. Serializers**
 ```python
 #  No depende de Django QuerySet directamente
 class OrderPaymentInputSerializer(Serializer):
