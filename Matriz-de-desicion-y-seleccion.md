@@ -1,5 +1,5 @@
 # Matriz de Decisión - Patrón Strangler
-# Módulo: Generación de Certificados
+## Módulo: Generación de Certificados
 
 ## Resumen Ejecutivo
 
